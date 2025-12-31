@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rith SaaS</title>
+  <meta name="description" content="Rith — delightful SaaS with a colorful interface and powerful features." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/logo.svg" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#" aria-label="Rith logo">
+        <img src="assets/logo.svg" alt="Rith logo" width="40" height="40" />
+        <span class="brand">Rith</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact" class="btn btn-ghost">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Bring delightful color to your workflow</h1>
+          <p class="lead">Rith makes it easy to manage teams, projects, and customers with a colorful UI designed to delight.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pricing">Get started — Free</a>
+            <form id="signup-form" class="signup-form">
+              <input type="email" id="email" name="email" placeholder="Your email" aria-label="Email" required />
+              <button type="submit" class="btn btn-accent">Notify me</button>
+            </form>
+          </div>
+          <p class="muted">No credit card required · 14-day trial</p>
+        </div>
+        <div class="hero-right" aria-hidden="true">
+          <!-- Decorative SVG illustration -->
+          <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" class="hero-illustration">
+            <defs>
+              <linearGradient id="grad" x1="0" x2="1">
+                <stop offset="0%" stop-color="var(--cathy-accent)" />
+                <stop offset="100%" stop-color="var(--cathy-primary)" />
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="600" height="400" rx="24" fill="url(#grad)" opacity="0.12" />
+            <circle cx="120" cy="100" r="50" fill="var(--cathy-emerald)" />
+            <circle cx="480" cy="260" r="70" fill="var(--cathy-deep)" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Features that sparkle ✨</h2>
+        <div class="features-grid">
+          <article class="feature">
+            <h3>Visual boards</h3>
+            <p>Drag and drop workflows, color-coded to match your brand or mood.</p>
+          </article>
+          <article class="feature">
+            <h3>Team collaboration</h3>
+            <p>Realtime updates, comments, and mentions keep your team in sync.</p>
+          </article>
+          <article class="feature">
+            <h3>Powerful automations</h3>
+            <p>Automate repetitive tasks with customizable rules and connectors.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <h2 class="section-title">Pricing</h2>
+        <div class="pricing-grid">
+          <div class="card">
+            <h3>Starter</h3>
+            <p class="price">Free</p>
+            <ul>
+              <li>Up to 5 users</li>
+              <li>Basic boards</li>
+              <li>Email support</li>
+            </ul>
+            <a class="btn btn-outline" href="#">Sign up</a>
+          </div>
+          <div class="card recommended">
+            <h3>Pro</h3>
+            <p class="price">$12 / mo</p>
+            <ul>
+              <li>Unlimited users</li>
+              <li>Advanced automations</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn-primary" href="#">Start free trial</a>
+          </div>
+          <div class="card">
+            <h3>Enterprise</h3>
+            <p class="price">Custom</p>
+            <ul>
+              <li>SAML & SSO</li>
+              <li>Enterprise SLAs</li>
+              <li>Dedicated support</li>
+            </ul>
+            <a class="btn btn-outline" href="#contact">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div class="container">
+        <div class="cta-card">
+          <h2>Ready to add color to your workflow?</h2>
+          <p>Start your 14-day free trial or talk to our team about Enterprise options.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#pricing">Start free trial</a>
+            <a class="btn btn-ghost" href="#contact">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <strong>Rith</strong> — made with ❤️ and color</div>
+      <div class="footer-links"><a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

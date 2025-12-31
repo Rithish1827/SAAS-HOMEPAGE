@@ -1,0 +1,115 @@
+/* Rith Colores — lively, friendly palette (dark theme variant) */
+:root{
+  --cathy-primary: #ff6b6b;    /* juicy pink */
+  --cathy-accent: #ffd166;     /* warm yellow */
+  --cathy-emerald: #06d6a0;    /* mint */
+  --cathy-deep: #118ab2;       /* teal */
+  --cathy-dark: #e6f0f5;       /* text on dark */
+  --muted: #9aa6b2;            /* muted on dark */
+  --bg: #071126;               /* page background */
+  --surface: #0b1a2b;          /* cards and surfaces */
+  --card-border: rgba(255,255,255,0.04);
+  --glow-primary: 0 10px 40px rgba(255,107,107,0.14);
+  --glow-accent: 0 10px 40px rgba(255,209,102,0.12);
+  --glow-emerald: 0 10px 40px rgba(6,214,160,0.12);
+  --glow-deep: 0 10px 40px rgba(17,138,178,0.14);
+  --radius: 12px;
+  --max-width: 1100px;
+}  
+
+*{box-sizing:border-box}
+html,body{
+  height:100%;
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+  line-height:1.45;
+  background:var(--bg);
+  color:var(--cathy-dark);
+  -webkit-font-smoothing:antialiased;
+}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px} 
+
+/* header */
+.site-header{backdrop-filter: blur(6px);}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.brand{font-weight:700;font-size:1.1rem}
+.nav-links{display:flex;gap:16px;list-style:none;margin:0;padding:0;align-items:center}
+
+/* Simple nav hover: color change only */
+.nav-links a{color:var(--cathy-dark);text-decoration:none;padding:6px 8px;display:inline-block;transition:color .16s ease}
+.nav-links a:hover{color:var(--cathy-accent)}
+.nav-links a:focus{outline:3px solid rgba(255,209,102,0.06);outline-offset:2px;border-radius:6px}
+
+@media (prefers-reduced-motion:reduce){.nav-links a{transition:none}}
+
+.nav-toggle{display:none;background:transparent;border:0;font-size:1.3rem}
+
+/* hero */
+.hero{padding:64px 0;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00));}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center} 
+.hero-left h1{font-size:clamp(1.6rem,3.4vw,2.6rem);margin:0 0 12px}
+.lead{color:var(--muted);margin:0 0 18px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.signup-form{display:flex;gap:8px;margin-left:8px}
+.signup-form input{padding:10px 12px;border-radius:10px;border:1px solid #e6e9ef}
+
+.hero-right{display:flex;justify-content:center}
+.hero-illustration{max-width:100%;height:auto;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.6);transition:transform .24s ease,filter .24s ease,box-shadow .24s ease}
+.hero-illustration:hover{transform:translateY(-6px) rotate(-0.6deg);filter:brightness(1.03);box-shadow:0 30px 60px rgba(17,138,178,0.12)}
+
+.muted{color:var(--muted);font-size:0.9rem;margin-top:12px} 
+
+/* features */
+.features{padding:56px 0}
+.section-title{font-size:1.25rem;margin:0 0 20px}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{padding:18px;border-radius:var(--radius);background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 18px rgba(2,6,23,0.5);border:1px solid var(--card-border);transition:transform .22s ease,box-shadow .22s ease,background .18s ease}
+.feature:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(6,214,160,0.06),0 6px 24px rgba(0,0,0,0.6);border-color:rgba(255,255,255,0.06)}
+.feature h3{margin:0 0 8px}  
+
+/* pricing */
+.pricing{padding:50px 0}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:22px;border-radius:14px;background:var(--surface);border:1px solid var(--card-border);text-align:center;color:var(--cathy-dark);transition:transform .22s ease,box-shadow .22s ease,border-color .18s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 48px rgba(6,214,160,0.06),0 8px 28px rgba(0,0,0,0.6);border-color:rgba(255,255,255,0.06)}
+.card.recommended{border:2px solid var(--cathy-primary);box-shadow:0 10px 30px rgba(17,138,178,0.08)}
+.card.recommended:hover{box-shadow:0 22px 60px rgba(255,107,107,0.12),0 12px 36px rgba(0,0,0,0.6);transform:translateY(-8px)}
+.price{font-weight:700;font-size:1.4rem;margin:10px 0}  
+
+/* CTA */
+.cta{padding:40px 0}
+.cta-card{padding:28px;border-radius:14px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid var(--card-border)}
+.cta-actions{display:flex;gap:12px} 
+
+/* footer */
+.site-footer{padding:28px 0;background:transparent;border-top:1px solid rgba(255,255,255,0.03);margin-top:48px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+.footer-links a{color:var(--muted);text-decoration:none} 
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;text-decoration:none;transition:transform .18s ease, box-shadow .18s ease, opacity .12s ease}
+.btn-primary{background:linear-gradient(90deg,var(--cathy-deep),var(--cathy-emerald));color:white}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-3px);box-shadow:0 10px 30px rgba(17,138,178,0.22),0 0 40px rgba(6,214,160,0.06)}
+.btn-accent{background:var(--cathy-accent);color:var(--cathy-dark)}
+.btn-accent:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,209,102,0.18)}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--cathy-dark)}
+.btn-outline:hover{transform:translateY(-2px);border-color:rgba(255,255,255,0.12);box-shadow:0 8px 24px rgba(255,255,255,0.03)}
+.btn-ghost{background:transparent;color:var(--cathy-accent)}
+.btn-ghost:hover{transform:translateY(-2px);text-shadow:0 0 8px rgba(255,209,102,0.12)}  
+
+/* small screens */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .nav-links{display:none;position:absolute;right:20px;top:64px;background:var(--surface);padding:12px;border-radius:8px;box-shadow:0 8px 24px rgba(2,6,23,0.5);border:1px solid var(--card-border)}
+  .nav-toggle{display:block}
+  .features-grid{grid-template-columns:1fr}
+  .pricing-grid{grid-template-columns:1fr}
+  .footer-inner{flex-direction:column;gap:12px}
+} 
+
+/* accessible focus */
+a:focus,button:focus,input:focus{outline:3px solid rgba(255,255,255,0.08);outline-offset:2px}
+
+/* utility */
+.text-center{text-align:center}
